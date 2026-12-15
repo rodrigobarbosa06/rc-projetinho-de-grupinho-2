@@ -1,1 +1,9 @@
 download
+# ficheiros descarregados nos testes
+teste.txt
+pipe.txt
+readme.txt
+*.iso
+# lixo do sistema
+*.o
+*~
